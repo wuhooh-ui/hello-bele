@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bele ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    z-index: 2;
+}
+
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 30px;
+    animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-600px) scale(2);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>I love you so much, Bele ❤️</h1>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTM = "❤️";
+
+    heart.style.left = Math.random90 * window.innerWidth + "px";
+    heart.style.top = window.innerheight + "px";
+    heart.style.fontSize = (20 + Math.random() * 40) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() =>{
+      heart.remove();
+      },4000);
+    }
+
+    setInterval(createHeart,250);
+    </script>
+
+    </body>
+    </html>
+
